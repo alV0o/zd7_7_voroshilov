@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">College App</string>
+    <string name="log_in">Вход</string>
+    <string name="welcome">Войти</string>
+    <string name="login">Логин</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="student">Студент</string>
+    <string name="admin_committee">Приемная комиссия</string>
+    <string name="teacher">Учитель</string>
+    <string name="back">Назад</string>
+    <string name="birthday">Дата рождения</string>
+    <string name="salary">Зарплата:</string>
+    <string name="salary_with_added">Зарплата с премией:</string>
+    <string name="search">Найти</string>
+    <string name="add_student">Добавить студента</string>
+    <string name="add_teacher">Добавить учителя</string>
+    <string name="search_students">Найти студентов</string>
+    <string name="search_teachers">Найти учителей</string>
+    <string name="help_search">Введите фамилию или группу</string>
+    <string name="by_name">По фамилии</string>
+    <string name="by_group">По группе</string>
+    <string name="help_search_teacher">Введите фамилию</string>
+    <string name="surname">Фамилия</string>
+    <string name="name">Имя</string>
+    <string name="lastname">Отчество</string>
+    <string name="help_spec">Введите/Выберите номер специальности</string>
+    <string name="budget">Бюджет</string>
+    <string name="gender">Пол</string>
+    <string name="add">Добавить</string>
+    <string name="add_to_stud">Добавить студенту</string>
+    <string name="add_to_teacher">Добавить учителю</string>
+    <string name="hours">Кол-во часов</string>
+    <string name="clear_specs">Очистить группы</string>
+    <string name="clear_specs_teacher">Очистить специальности</string>
+</resources>

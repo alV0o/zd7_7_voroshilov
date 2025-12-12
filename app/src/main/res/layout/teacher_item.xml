@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/teacher_bg"
+    android:padding="10dp"
+    android:layout_margin="10dp">
+    <TextView
+        android:id="@+id/fio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ворошилов Александр Константинович"
+        android:textSize="20sp"/>
+
+    <TextView
+        android:id="@+id/specs_with_hours"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Номер(-а) специальностей: 09.02.07 (90 ч.), 13.10.20 (20 ч.)"/>
+    <TextView
+        android:id="@+id/salary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Основная зарплата: 200000"/>
+    <TextView
+        android:id="@+id/salary_with_bonus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Зарплата с премией: 250000"/>
+</LinearLayout>
